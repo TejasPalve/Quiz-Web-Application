@@ -30,7 +30,7 @@ MySql
 Installation
 Clone the repo :
 
-git clone https://github.com/mehkad/Java-Quiz.git
+git clone https://github.com/TejasPalve/Quiz-Web-Application.git
 Run phpmyadmin from wamp server and create a database
 
 Go to ./srsc/main/resources/application.properties and change what seems convinient for your usage:
